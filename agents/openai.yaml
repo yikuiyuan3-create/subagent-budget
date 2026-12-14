@@ -1,0 +1,4 @@
+interface:
+  display_name: "子智能体额度管家"
+  short_description: "按任务规模和可用名额分批派发子智能体，控制并发、重试和额度消耗"
+  default_prompt: "用 $subagent-budget 评估这项任务是否值得并行，先安排小批次，再根据验收结果调整并发。"
